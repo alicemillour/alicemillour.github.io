@@ -17,10 +17,10 @@ Moodle : Ingénierie des langues L3A (A. Millour), clé idlL3A
 - TP2 <a href="https://hackmd.io/ESBGG8uUQoK_qTneaZMgHQ?view"> Génération de texte avec des chaînes de Markov</a>
 5. xxx idl_05 <a href="https://hackmd.io/rNxJQ8OhTCSxssklbzwLeA"> Chaînes de Markov cachées, annotation en POS </a><!-- https://hackmd.io/rNxJQ8OhTCSxssklbzwLeA --> 
 - TP3  <a href="https://hackmd.io/oCYeIz7lQDWmo1FxOVmZ3A"> HMM et POS-tagging </a>
+6. idl_06 <a href="https://hackmd.io/ObRn2W1PTo-NcPZEUbHhEQ"> Word Vectors </a>
+- TP4 <a href="https://hackmd.io/VtyqX4cYT0GZ5Q26wKd8Jg"> Word Vectors </a>
 
-
-<!-- 
-6. <a href="https://hackmd.io/VtyqX4cYT0GZ5Q26wKd8Jg?view"> idl_06 Word Vectors </a>
+<!--
 7. <a href="https://hackmd.io/4LLHKj9AQoOnVC9cDs9J_w"> idl_07 Similarité entre documents TF/IDF 
 8. idl_08 Classification de documents 
 10. idl_09 Intro aux gros modèles de langue
