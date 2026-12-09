@@ -19,9 +19,14 @@ Moodle : Ingénierie des langues L3A (A. Millour), clé idlL3A
 - TP3  <a href="https://hackmd.io/oCYeIz7lQDWmo1FxOVmZ3A"> HMM et POS-tagging </a>
 6. idl_06 <a href="https://hackmd.io/ObRn2W1PTo-NcPZEUbHhEQ"> Word Vectors </a>
 - TP4 <a href="https://hackmd.io/VtyqX4cYT0GZ5Q26wKd8Jg"> Word Vectors </a>
+7. idl_06 <a href="https://hackmd.io/4LLHKj9AQoOnVC9cDs9J_w">  Similarité entre documents TF/IDF 
+- TP5 [À rendre après la pause pédagogique] <a href="https://hackmd.io/LzYufqQtTh277vu5F87ibA"> Système de recommandation de films </a>
+
+
+
+TP7 L3X 25/03 <a href="https://hackmd.io/LzYufqQtTh277vu5F87ibA"> Système de recommandation de films </a>
 
 <!--
-7. <a href="https://hackmd.io/4LLHKj9AQoOnVC9cDs9J_w"> idl_07 Similarité entre documents TF/IDF 
 8. idl_08 Classification de documents 
 10. idl_09 Intro aux gros modèles de langue
 
@@ -32,5 +37,4 @@ TP2 L3X 04/02 <a href="https://hackmd.io/1XWQ4hU-SImiAQq2WqXKYg"> Découpage en 
 TP3 L3X 11/02 <a href="https://hackmd.io/NgPE_qaZQlO5DLBpMGXwjg"> Identification de langue </a>
 TP5 L3X 04/03 <a href="https://hackmd.io/oCYeIz7lQDWmo1FxOVmZ3A"> HMM et POS-tagging </a>
 TP6 L3X 18/03 <a href="https://hackmd.io/ObRn2W1PTo-NcPZEUbHhEQ"> Word Vectors </a>
-TP7 L3X 25/03 <a href="https://hackmd.io/LzYufqQtTh277vu5F87ibA"> Système de recommandation de films </a>
 -->
