@@ -26,6 +26,9 @@ author_profile: true
 - <a href="https://pads.up8.edu/X2h4TjoxS8e8enJG6TTOTA#"> Cours 4 - Erreurs, exceptions, boucles imbriquées, récursivité</a>
 - <a href="/assets/cours/MdlP/cours4/cours4-correction.py"> cours4-correction.py </a>
 
+
+<h3 id="mdlp-2"> Seance 5 </h3>
+- <a href="https://pads.up8.edu/n3xn9zxuR96RWbo-our-mA?view"> Cours 5 - Portée et passage de variable</a>
 <!--
 - Solution possible avec boucles et fonctions : <a href="/assets/cours/MdlP/mdlp01-tartine_pseudocode.txt">mdlp01-tartine_pseudocode.txt</a> 
 
